@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ක්වොන්ටම් හෘද ස්පන්දනය</title>
+    <!-- Google Fonts Infrastructure for Sinhala Typography -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Noto+Serif+Sinhala:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Scroll Tracker Bar -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- Floating Top Control Panel -->
+    <div class="control-panel">
+        <div class="reading-meta">
+            <span id="time-remaining">කතාව පූරණය වෙමින් පවතී...</span>
+        </div>
+        <button id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle Reading Theme">ඇසට පහසු අඳුරු මාදිලිය</button>
+    </div>
+
+    <!-- Story Vessel Layout -->
+    <main class="story-wrapper">
+        
+        <header class="story-header">
+            <h1 class="story-main-title">ක්වොන්ටම් හෘද ස්පන්දනය</h1>
+            <div class="story-author">විද්‍යා ප්‍රබන්ධ නවකතාව</div>
+            <div class="decorative-divider">⚛</div>
+        </header>
+
+        <!-- Dynamic Content Injection Area -->
+        <article class="story-body" id="story-content">
+            <p class="story-paragraph" style="text-align: center; opacity: 0.5;">මඳක් රැඳී සිටින්න...</p>
+        </article>
+
+        <footer class="story-footer">
+            <div class="decorative-divider">⚛</div>
+            <p class="end-text">- සමාප්තයි -</p>
+            <button class="top-btn" onclick="scrollToTop()">ආපසු වට මුලට</button>
+        </footer>
+
+    </main>
+
+    <!-- Global Javascript Component Architecture -->
+    <script src="js/script.js"></script>
+</body>
+</html>
